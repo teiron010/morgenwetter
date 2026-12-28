@@ -1,0 +1,35 @@
+{
+  "name": "Städel zu Hause",
+  "version": "1.0.0",
+  "description": "Jede Woche hängt ein anderes Gemälde aus dem Frankfurter Städel im Rahmen.",
+  "timezone": "Europe/Berlin",
+  "renderPage": "./staedel.html",
+  "nativeSettings": {
+    "wechsel": "Jede Woche",
+    "schild": "Wie im Museum"
+  },
+  "formSchema": {
+    "type": "object",
+    "properties": {
+      "wechsel": {
+        "type": "string",
+        "title": "Wie oft kommt ein neues Bild?",
+        "enum": [
+          "Jede Woche",
+          "Jeden Tag"
+        ],
+        "default": "Jede Woche"
+      },
+      "schild": {
+        "type": "string",
+        "title": "Wie soll es aussehen?",
+        "description": "Im Museum hängt das Bild an einer farbigen Wand, mit Titel und Maler.",
+        "enum": [
+          "Wie im Museum",
+          "Nur das Bild"
+        ],
+        "default": "Wie im Museum"
+      }
+    }
+  }
+}
