@@ -1,0 +1,8 @@
+{
+  "name": "Kunst des Tages",
+  "description": "Jeden Tag eine neue, randlose Illustration. Die Auswahl wechselt um Mitternacht deutscher Zeit.",
+  "version": "1.0.0",
+  "nativeSettings": {},
+  "formSchema": {"type": "object", "properties": {}},
+  "renderPage": "./kunst.html"
+}
