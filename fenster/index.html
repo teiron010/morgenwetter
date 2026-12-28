@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Das Fenster</title>
+<style>body{margin:0;background:white;overflow:hidden}svg{display:block;width:100vw;height:100vh}</style>
+<body>
+<div id="website-has-loading-element" hidden></div>
+<main></main>
+<script src="fenster.js"></script>
+<script>
+let choice=new URLSearchParams(location.search).get('motiv'),last='';
+function show(){
+ const index=views.findIndex(([place],i)=>choice===place||Number(choice)===i+1);
+ const n=index<0?slot(new Date()):index;
+ const scale=1200/Math.min(innerWidth,innerHeight);
+ const key=[n,innerWidth,innerHeight].join('/');
+ if(last===key)return;
+ last=key;
+ const marker=document.querySelector('[id^="website-has-"]');
+ marker.id='website-has-loading-element';
+ const main=document.querySelector('main');
+ main.innerHTML=draw(n,Math.round(innerWidth*scale),Math.round(innerHeight*scale));
+ const image=main.querySelector('image');
+ image.onload=()=>{if(last===key)marker.id='website-has-loaded'};
+ image.onerror=()=>{last='';main.textContent='Bilddatei fehlt: blick-'+(n+1)+'.png'};
+}
+addEventListener('message',e=>{
+ if(e.data?.type!=='INIT')return;
+ const value=e.data.data?.meta?.pluginSettings?.motiv;
+ if(typeof value==='string')choice=value;
+ show();
+});
+addEventListener('resize',show);
+setTimeout(show,350);setInterval(show,60000);
+</script>
+</body></html>

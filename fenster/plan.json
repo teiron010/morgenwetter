@@ -1,0 +1,45 @@
+{
+  "name": "Das Fenster",
+  "description": "24 illustrierte Ausblicke im Rundbogen. Täglicher Wechsel ab 06:00 Uhr deutscher Zeit oder ein festes Motiv.",
+  "version": "1.0.0",
+  "nativeSettings": {},
+  "formSchema": {
+    "type": "object",
+    "properties": {
+      "motiv": {
+        "type": "string",
+        "title": "Ausblick",
+        "description": "Täglich wechseln oder einen Ort fest auswählen.",
+        "enum": [
+          "Täglich wechseln",
+          "Kyoto",
+          "Paris",
+          "Zermatt",
+          "Mond",
+          "Santorin",
+          "Venedig",
+          "Monument Valley",
+          "Fjord",
+          "Tokyo",
+          "New York",
+          "Berlin",
+          "Sydney",
+          "Fuji",
+          "Lissabon",
+          "Gizeh",
+          "Rio de Janeiro",
+          "London",
+          "Amsterdam",
+          "Frankfurt",
+          "San Francisco",
+          "Istanbul",
+          "Kappadokien",
+          "Marrakesch",
+          "Singapur"
+        ],
+        "default": "Täglich wechseln"
+      }
+    }
+  },
+  "renderPage": "./index.html"
+}
