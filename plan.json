@@ -1,0 +1,8 @@
+{
+  "name": "Wetter Frankfurt am Main",
+  "version": "1.0.0",
+  "description": "Aktuelles Wetter und Temperaturverlauf für Frankfurt am Main auf dem OpenPaper L.",
+  "nativeSettings": {},
+  "formSchema": {"type": "object", "properties": {}},
+  "renderPage": "./index.html"
+}
