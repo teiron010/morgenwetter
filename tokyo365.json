@@ -1,0 +1,86 @@
+{
+  "name": "Tokyo Apartment 365",
+  "description": "Zwölf Blicke auf Tokyo mit vier Tageszeiten, vier Jahreszeiten und einer Katze. Viertel und Zimmerdetails wechseln täglich. Die Uhr richtet sich nach Berlin oder Tokyo.",
+  "version": "1.0.0",
+  "nativeSettings": {},
+  "formSchema": {
+    "type": "object",
+    "properties": {
+      "ort": {
+        "type": "string",
+        "title": "Viertel",
+        "enum": [
+          "Täglich wechseln",
+          "Shinjuku",
+          "Shibuya",
+          "Asakusa",
+          "Nakameguro",
+          "Akihabara",
+          "Odaiba",
+          "Shimokitazawa",
+          "Shiba",
+          "Ryōgoku",
+          "Yanaka",
+          "Setagaya",
+          "Ginza"
+        ],
+        "default": "Täglich wechseln"
+      },
+      "licht": {
+        "type": "string",
+        "title": "Licht",
+        "enum": [
+          "Automatisch",
+          "Morgen",
+          "Tag",
+          "Abend",
+          "Nacht"
+        ],
+        "default": "Automatisch"
+      },
+      "zeit": {
+        "type": "string",
+        "title": "Ortszeit",
+        "enum": [
+          "Berlin",
+          "Tokyo"
+        ],
+        "default": "Berlin"
+      },
+      "saison": {
+        "type": "string",
+        "title": "Jahreszeit",
+        "enum": [
+          "Nach Kalender",
+          "Frühling",
+          "Sommer",
+          "Herbst",
+          "Winter"
+        ],
+        "default": "Nach Kalender"
+      },
+      "katze": {
+        "type": "string",
+        "title": "Katze",
+        "enum": [
+          "Abwechselnd",
+          "Schlafend",
+          "Am Fenster",
+          "Wach",
+          "Streckend"
+        ],
+        "default": "Abwechselnd"
+      },
+      "schild": {
+        "type": "string",
+        "title": "Name am Fenster",
+        "enum": [
+          "Anzeigen",
+          "Ausblenden"
+        ],
+        "default": "Anzeigen"
+      }
+    }
+  },
+  "renderPage": "./tokyo365.html"
+}
